@@ -1,96 +1,249 @@
-        <div class="job">
-            DELIVERY CAPTAIN
-        </div>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#080808" />
+  <meta name="description" content="Abdelmotalp Hafez Ahmed — Delivery Captain. Get in touch by phone, WhatsApp, or email." />
+  <title>Abdelmotalp Hafez Ahmed | Delivery Captain</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --page: #f1f1f1;
+      --card: #080808;
+      --white: #f8f8f8;
+      --muted: #aaa;
+      --line: #383838;
+    }
 
-        <div class="arabic-job">
-            كابتن توصيل
-        </div>
+    * { box-sizing: border-box; }
 
-        <div class="divider"></div>
+    html { min-width: 320px; background: var(--page); }
 
-    </header>
+    body {
+      margin: 0;
+      padding: 26px 14px;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      background: var(--page);
+      color: var(--white);
+      font-family: Arial, Helvetica, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
 
-    <main class="content">
+    .profile-card {
+      width: min(100%, 650px);
+      min-height: 100%;
+      padding: clamp(30px, 7vw, 58px) clamp(22px, 6vw, 42px) 42px;
+      border-radius: 42px;
+      background: var(--card);
+      text-align: center;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    }
 
-        <section class="motto">
+    .portrait {
+      display: block;
+      width: min(58vw, 238px);
+      aspect-ratio: 4 / 5;
+      margin: 0 auto 34px;
+      object-fit: cover;
+      object-position: 50% 61%;
+      border: 1px solid #555;
+      border-radius: 24px;
+      background: #161616;
+    }
 
-            <h2>
-                Delivering with Care,<br>
-                Driving with Safety
-            </h2>
+    h1 {
+      margin: 0;
+      color: var(--white);
+      font-size: clamp(25px, 5.2vw, 34px);
+      line-height: 1.2;
+      font-weight: 700;
+      letter-spacing: -0.7px;
+    }
 
-            <p>
-                نوصل باهتمام، نسوق بأمان
-            </p>
+    .job-title {
+      margin: 20px 0 0;
+      color: #c5c5c5;
+      font-size: 15px;
+      font-weight: 400;
+      letter-spacing: 5px;
+    }
 
-        </section>
+    .rule {
+      height: 1px;
+      margin: 48px 0 42px;
+      border: 0;
+      background: var(--line);
+    }
 
-        <div class="section-title">
-            تواصل معنا
-            <small>GET IN TOUCH</small>
-        </div>
+    .section-title {
+      margin: 0 0 26px;
+      color: #aaa;
+      font-size: 14px;
+      font-weight: 400;
+      letter-spacing: 5px;
+    }
 
-        <!-- Phone 1 -->
-        <a class="contact" href="tel:01098252685">
+    .contact-list {
+      display: grid;
+      gap: 16px;
+    }
 
-            <span class="contact-label">
-                اتصال هاتفي
-            </span>
+    .contact-link {
+      min-height: 78px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 18px 25px;
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      color: var(--white);
+      text-decoration: none;
+      text-align: left;
+      transition: background-color 160ms ease, border-color 160ms ease, transform 160ms ease;
+    }
 
-            <span class="number">
-                01098252685
-            </span>
+    .contact-link:hover,
+    .contact-link:focus-visible {
+      background: #151515;
+      border-color: #888;
+    }
 
+    .contact-link:active { transform: scale(0.99); }
+
+    .contact-value {
+      min-width: 0;
+      overflow-wrap: anywhere;
+      font-size: clamp(16px, 3.8vw, 23px);
+      font-weight: 600;
+      letter-spacing: 0.1px;
+    }
+
+    .contact-action {
+      flex: 0 0 auto;
+      color: #c8c8c8;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 1.4px;
+      white-space: nowrap;
+    }
+
+    .save-button {
+      width: 100%;
+      min-height: 78px;
+      margin-top: 22px;
+      padding: 18px 24px;
+      border: 0;
+      border-radius: 20px;
+      background: #fff;
+      color: #090909;
+      font: inherit;
+      font-size: 16px;
+      font-weight: 800;
+      letter-spacing: 1.5px;
+      cursor: pointer;
+      transition: background-color 160ms ease, transform 160ms ease;
+    }
+
+    .save-button:hover { background: #e8e8e8; }
+    .save-button:active { transform: scale(0.99); }
+
+    .tagline {
+      margin: 55px 0 0;
+      color: var(--white);
+      font-size: clamp(16px, 3.8vw, 22px);
+      font-weight: 600;
+      line-height: 1.55;
+    }
+
+    .tagline-ar {
+      margin: 16px 0 0;
+      color: #dedede;
+      font-family: Tahoma, Arial, sans-serif;
+      font-size: clamp(17px, 4vw, 23px);
+      line-height: 1.7;
+      direction: rtl;
+    }
+
+    @media (max-width: 420px) {
+      body { padding: 12px 10px; }
+      .profile-card { border-radius: 34px; padding-top: 34px; }
+      .contact-link { min-height: 72px; padding: 16px 18px; }
+      .contact-action { font-size: 10px; letter-spacing: 1px; }
+      .rule { margin: 40px 0 36px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { transition: none !important; }
+    }
+  </style>
+</head>
+<body>
+  <main class="profile-card">
+    <img class="portrait" src="father-photo.jpg" alt="Abdelmotalp Hafez Ahmed" />
+
+    <h1>Abdelmotalp Hafez Ahmed</h1>
+    <p class="job-title">DELIVERY CAPTAIN</p>
+
+    <hr class="rule" />
+
+    <section aria-labelledby="contact-heading">
+      <h2 class="section-title" id="contact-heading">CONTACT</h2>
+
+      <div class="contact-list">
+        <a class="contact-link" href="https://wa.me/201224522797" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp at 01224522797">
+          <span class="contact-value">01224522797</span>
+          <span class="contact-action">WHATSAPP ↗</span>
         </a>
 
-        <!-- Phone 2 -->
-        <a class="contact" href="tel:01224522797">
-
-            <span class="contact-label">
-                اتصال هاتفي
-            </span>
-
-            <span class="number">
-                01224522797
-            </span>
-
+        <a class="contact-link" href="tel:+201098252685" aria-label="Call 01098252685">
+          <span class="contact-value">01098252685</span>
+          <span class="contact-action">CALL ↗</span>
         </a>
 
-        <!-- WhatsApp -->
-        <a class="contact whatsapp"
-           href="https://wa.me/201224527977"
-           target="_blank"
-           rel="noopener">
-
-            <svg viewBox="0 0 24 24"
-                 xmlns="http://www.w3.org/2000/svg">
-                <path d="M20.52 3.48A11.78 11.78 0 0 0 12.13 0C5.58 0 .25 5.33.25 11.88c0 2.09.55 4.13 1.59 5.93L.15 24l6.34-1.66a11.9 11.9 0 0 0 5.64 1.43h.01c6.55 0 11.88-5.33 11.88-11.88 0-3.17-1.24-6.15-3.5-8.41zM12.14 21.7a9.8 9.8 0 0 1-5-.14l-.36-.14-3.76.99 1-3.67-.23-.38a9.8 9.8 0 1 1 8.35 3.34zm5.38-7.35c-.29-.15-1.72-.85-1.99-.95-.27-.1-.46-.15-.65.15-.2.29-.75.95-.92 1.14-.17.2-.34.22-.63.07-.29-.15-1.23-.45-2.35-1.44-.87-.78-1.46-1.74-1.63-2.03-.17-.29-.02-.45.13-.6.13-.13.29-.34.44-.51.15-.17.2-.29.29-.49.1-.2.05-.37-.02-.52-.07-.15-.65-1.57-.9-2.15-.24-.57-.48-.49-.65-.5h-.56c-.2 0-.52.07-.8.37-.27.29-1.04 1.02-1.04 2.49s1.06 2.88 1.21 3.08c.15.2 2.09 3.19 5.06 4.47.71.31 1.36.2 1.87.12.57-.09 1.72-.7 1.96-1.38.24-.68.24-1.26.17-1.38-.07-.12-.27-.2-.56-.34z"/>
-            </svg>
-
-            تواصل معنا عبر WhatsApp
-
+        <a class="contact-link" href="mailto:abdelmotalphafez@gmail.com" aria-label="Email Abdelmotalp Hafez Ahmed">
+          <span class="contact-value">abdelmotalphafez@gmail.com</span>
+          <span class="contact-action">EMAIL ↗</span>
         </a>
+      </div>
 
-        <!-- Email -->
-        <a class="contact email"
-           href="mailto:abdelmotalphafez@gmail.com">
+      <button class="save-button" id="save-contact" type="button">SAVE CONTACT</button>
+    </section>
 
-            <span class="email-label">
-                البريد الإلكتروني
-            </span>
+    <p class="tagline">Delivering with Care, Driving with Safety.</p>
+    <p class="tagline-ar" lang="ar">التوصيل باهتمام، والقيادة بأمان.</p>
+  </main>
 
-            abdelmotalphafez@gmail.com
+  <script>
+    document.getElementById('save-contact').addEventListener('click', function () {
+      const vCard = [
+        'BEGIN:VCARD',
+        'VERSION:3.0',
+        'N:Ahmed;Abdelmotalp Hafez;;;',
+        'FN:Abdelmotalp Hafez Ahmed',
+        'TITLE:Delivery Captain',
+        'TEL;TYPE=CELL,VOICE:+201224522797',
+        'TEL;TYPE=WORK,VOICE:+201098252685',
+        'EMAIL:abdelmotalphafez@gmail.com',
+        'URL:https://mennaabdelmotalpe-coder.github.io/abdelmotalp-profile/',
+        'END:VCARD'
+      ].join('\r\n');
 
-        </a>
-
-    </main>
-
-    <footer class="footer">
-        DELIVERING WITH CARE • DRIVING WITH SAFETY
-    </footer>
-
-</div>
-
+      const file = new Blob([vCard], { type: 'text/vcard;charset=utf-8' });
+      const url = URL.createObjectURL(file);
+      const link = document.createElement('a');
+      link.href = url;
+      link.download = 'Abdelmotalp-Hafez-Ahmed.vcf';
+      document.body.appendChild(link);
+      link.click();
+      link.remove();
+      URL.revokeObjectURL(url);
+    });
+  </script>
 </body>
 </html>
-
